@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0f0e16">
+<title>Golden Hour · 第一章宣传片 / Chapter 01 Trailers</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23ffb83c'/%3E%3C/svg%3E">
+<style>
+:root{color-scheme:dark;--gold:#ffbe40;--paper:#fff4dd;--line:#ffedcf35}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100svh;background:radial-gradient(ellipse at 22% -10%,#402332,transparent 54%),#0f0e16;color:var(--paper);font:500 15px/1.4 system-ui,-apple-system,sans-serif}
+main{width:min(94vw,1136px);margin:auto;padding:max(16px,env(safe-area-inset-top)) 0 max(18px,env(safe-area-inset-bottom))}
+header,nav,.brand,.play,footer,.tabs,.download{display:flex;align-items:center}
+header,footer{justify-content:space-between;gap:14px}
+header{padding:6px 0 18px}
+a,button{font:inherit;text-decoration:none;color:inherit;cursor:pointer;touch-action:manipulation}
+a:focus-visible,button:focus-visible{outline:2px solid white;outline-offset:4px}
+.brand{gap:12px}
+.brand svg{color:var(--gold);width:38px;height:38px}
+.brand strong{font:italic 1000 clamp(17px,2.5vw,30px)/1 Arial,sans-serif;letter-spacing:-.045em}
+.brand em{color:var(--gold)}
+small{font-size:12px;color:#e2d4c8;letter-spacing:.18em;font-weight:650}
+small:before{content:"";display:inline-block;vertical-align:middle;width:22px;height:1px;background:var(--gold);margin:0 16px 0 4px}
+.play{font-weight:750;gap:11px;background:var(--gold);color:#1d141e;padding:11px 18px;border-radius:6px}
+.play:hover{background:#ffd178}
+.play svg,.download svg{height:1.13em;width:1.13em}
+.stage{display:grid;place-items:center}
+video{display:block;max-width:100%;height:auto;width:min(100%,calc((100vh - 196px)*16/9));width:min(100%,calc((100svh - 196px)*16/9));border-radius:8px;outline:1px solid var(--line);background:#080713;box-shadow:0 20px 60px #0005;aspect-ratio:16/9}
+body.portrait video{aspect-ratio:9/16;width:min(100%,calc((100vh - 196px)*9/16));width:min(100%,calc((100svh - 196px)*9/16))}
+video::cue{color:#fff7df;background-color:rgba(9,7,16,.84);font-family:system-ui,sans-serif}
+footer{padding-top:18px;flex-wrap:wrap}
+.tabs{gap:4px;border:1px solid var(--line);border-radius:8px;padding:3px}
+.tabs a{display:block;font-weight:600;border-radius:5px;padding:10px 14px;color:#dacfcf;text-align:center;font-size:14px}
+.tabs a[aria-current]{background:#fff0ce1a;color:var(--gold)}
+.tabs a:hover,.download:hover,.details a:hover{color:white}
+.download{color:var(--gold);font-size:14px;gap:8px;padding:8px 0}
+.details{display:flex;flex-wrap:wrap;align-items:center;gap:14px;color:#c8bfc2;font-size:13px;margin-top:18px;border-top:1px solid var(--line);padding:15px 0 0}
+.details a{margin-left:auto}
+#cc{border:1px solid var(--line);border-radius:5px;padding:5px 8px;background:transparent;font-size:12px}
+#cc[aria-pressed=true]{color:var(--gold);border-color:#ffbe4066}
+#cc[hidden]{display:none}
+@media(max-width:760px){small{display:none}.brand{gap:7px}.brand svg{width:27px;height:27px}header{padding-top:0}.play{font-size:13px;padding:10px 13px;gap:6px}.tabs a{padding:9px 10px;font-size:13px}.details{gap:12px}.details span{font-size:12px}}
+@media(max-width:545px){.tabs{width:100%}.tabs a{flex:1}.details{margin-top:4px}.details a{margin:0}.download{font-size:13px;padding:5px 2px 10px}body.portrait video{width:min(100%,calc((100svh - 217px)*9/16))}footer{gap:8px}}
+@media(orientation:landscape) and (max-height:555px){main{padding-block:5px}header{padding:0 0 7px}.play{padding:6px 12px}.brand svg{height:28px}video{width:min(100%,calc((100svh - 108px)*16/9))}body.portrait video{width:min(100%,calc((100svh - 108px)*9/16))}footer{padding-top:8px}.tabs a{padding:7px 9px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+ <div class="brand">
+  <svg viewBox="0 0 48 48" fill="currentColor" aria-hidden="true"><path d="M4 29a20 20 0 0 1 40 0Z"/><path d="M5 33h38M9 38h30M16 43h16" stroke="currentColor" stroke-width="3.1"/><path d="m14 22 6-6 3 2 8-7 4 3" fill="none" stroke="#fff6d9" stroke-width="1.7"/></svg>
+  <strong>GOLDEN <em>HOUR</em></strong><small>CH. 01 &nbsp; DEAD AIR</small>
+ </div>
+ <a class="play" href="../"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4 20 12 6 20Z" fill="currentColor"/></svg>试玩 / Play</a>
+</header>
+<div class="stage">
+ <video id="movie" controls playsinline preload="metadata" aria-label="Golden Hour 宣传片 / Game trailer">
+  <track id="en" src="english.vtt" kind="subtitles" srclang="en" label="English" default>
+ </video>
+</div>
+<footer>
+ <nav class="tabs" aria-label="画幅 / Aspect ratio">
+  <a href="./" id="land">横屏 / Landscape</a>
+  <a href="?cut=9x16" id="port">竖屏 / Portrait</a>
+ </nav>
+ <a class="download" id="download" href="https://github.com/zhoulei-source/golden-hour/releases/tag/chapter-01-trailers"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>下载原片 / Download 1080p</a>
+</footer>
+<div class="details">
+ <button id="cc" hidden aria-pressed="true">CC · English</button>
+ <span>配乐 / Music &nbsp; <i>Nightshift</i></span>
+ <a href="https://github.com/zhoulei-source/golden-hour#readme">提示词 / Prompts ↗</a>
+</div>
+<noscript><p><a href="16x9.mp4">横屏 / Landscape MP4</a> &nbsp; · &nbsp; <a href="9x16.mp4">竖屏 / Portrait MP4</a></p></noscript>
+</main>
+<script>
+(function(){
+ const video=document.getElementById('movie'),cc=document.getElementById('cc'),sub=document.getElementById('en').track;
+ const a=document.getElementById('land'),b=document.getElementById('port'),link=document.getElementById('download');
+ function current(){return new URLSearchParams(location.search).get('cut')==='9x16'}
+ function sync(){cc.setAttribute('aria-pressed',String(sub.mode==='showing'))}
+ let captions=true;
+ function show(portrait){
+  const cut=portrait?'9x16':'16x9',t=video.ended?0:video.currentTime,running=!video.paused;
+  document.body.classList.toggle('portrait',portrait);
+  (portrait?a:b).removeAttribute('aria-current');
+  (portrait?b:a).setAttribute('aria-current','page');
+  link.href='https://github.com/zhoulei-source/golden-hour/releases/download/chapter-01-trailers/Golden-Hour-'+cut+'.mp4';
+  video.poster=cut+'.jpg';
+  video.onloadedmetadata=function(){if(t>0)video.currentTime=Math.min(t,video.duration);sub.mode=captions?'showing':'disabled';sync()};
+  video.src=cut+'.mp4';
+  if(running)video.play().catch(function(){});
+ }
+ for(const tab of [a,b])tab.onclick=function(e){
+  if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;
+  e.preventDefault();if(this.hasAttribute('aria-current'))return;
+  history.pushState(null,'',this.href);show(current());
+ };
+ cc.hidden=false;
+ cc.onclick=function(){captions=sub.mode!=='showing';sub.mode=captions?'showing':'disabled';sync()};
+ video.textTracks.addEventListener('change',sync);
+ window.onpopstate=function(){show(current())};
+ show(current())
+})();
+</script>
+</body></html>
